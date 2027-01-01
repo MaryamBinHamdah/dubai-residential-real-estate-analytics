@@ -1,0 +1,12 @@
+decision,reason,consequence
+Convert numeric fields,Required for calculations and validation,Invalid values can be identified before analysis
+Remove exact duplicate rows,Prevents repeated records from affecting summaries,Prepared row counts are reduced where duplicates existed
+Keep residential unit transactions,Matches the approved residential case,Non-residential and non-unit records are excluded
+Keep rental records with TOTAL_PROPERTIES equal to 1,Creates a comparable rental record measure,Grouped rental records are excluded
+Use ACTUAL_AREA greater than 20,Supports valid per-square-metre calculations,Invalid or very small areas are excluded
+Exclude negative service costs,Creates a non-negative service-charge indicator,Negative service-cost records are excluded
+Keep IQR outliers,They may represent genuine high-value properties,Median summaries are used for comparison
+Standardise community names,Supports matching between different datasets,A common KEY is created
+Deduplicate Lookup Areas by KEY,Creates one official reference row per community,The lookup table contains unique community keys
+Aggregate before merging,Prevents many-to-many joins and row multiplication,The final integration is conducted at community level
+Keep unmatched communities in validation results,Prevents unsupported geographic matches,Unmatched keys remain visible for review

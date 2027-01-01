@@ -1,0 +1,17 @@
+check,result,status
+Prepared transaction rows,130932,Checked
+Prepared rental rows,3251,Checked
+Prepared service-charge rows,85500,Checked
+Prepared permit rows,1750,Checked
+Community indicator rows,299,Checked
+Unique community keys,299,Checked
+Duplicate community keys,0,Checked
+Unmatched transaction communities,73,Checked
+Unmatched rental communities,0,Checked
+Unmatched service communities,101,Checked
+Transaction values valid,True,Checked
+Rental values valid,True,Checked
+Service-charge values valid,True,Checked
+Permit values valid,True,Checked
+Permit dates valid,True,Checked
+Permit category valid,True,Checked
